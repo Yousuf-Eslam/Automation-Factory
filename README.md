@@ -3,13 +3,13 @@ Factory simulation of a production line, machining operations and assembly.
 
 
 **Components**
-Conveyor Belts: 14
-Machining Stations: 2(one for bases and one for lids)
-Pick&Place 2-Axis: 3 
-Conveyor wheels: 37
-Pusher: 3
-Camera: 1
-Sensor: 2
+- Conveyor Belts: 14
+- Machining Stations: 2(one for bases and one for lids)
+- Pick&Place 2-Axis: 3 
+- Conveyor wheels: 37
+- Pusher: 3
+- Camera: 1
+- Sensor: 2
 
 
 <img width="785" height="765" alt="image" src="https://github.com/user-attachments/assets/b5934dad-4953-4d72-99f5-1ba8616aa536" />
